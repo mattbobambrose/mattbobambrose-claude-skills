@@ -41,7 +41,7 @@ Suggest new tests and add tests to raise coverage. 2 skills.
 
 ### project-tools
 
-Suggest features, suggest plugins, draft commits, scaffold skills, audit skill types, validate marketplace, bump versions, generate changelogs, port skills, rename plugins, and check git status. 11 skills/commands.
+Suggest features, suggest plugins, draft commits, scaffold skills, audit skill types, validate marketplace, bump versions, generate changelogs, port skills, rename plugins, check git status, and capture future ideas. 12 skills/commands.
 
 - `/suggest-features` — Analyze the project and existing functionality to suggest new features worth adding
 - `/suggest-plugins` — Analyze the project and existing plugins to suggest new plugins worth adding
@@ -54,6 +54,7 @@ Suggest features, suggest plugins, draft commits, scaffold skills, audit skill t
 - `/port-skill <source-path-or-url> <target-plugin>` — Port a skill from an external source into the marketplace with full wiring
 - `/rename-plugin <old-name> <new-name>` — Rename a plugin across all marketplace files including directory, catalog, and README
 - `/git-check` — Report uncommitted changes and unpushed commits in the current repo
+- `/idea <idea text>` — Capture a future idea mid-conversation into FUTURE_IDEAS.md at the project root without derailing the current task
 
 ---
 
