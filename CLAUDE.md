@@ -39,6 +39,7 @@ Use semver: patch (1.0.0 → 1.0.1) for skill edits, minor (1.0.0 → 1.1.0) for
 3. Bump version (minor) in `.claude-plugin/marketplace.json`
 4. Update the plugin's `"description"` in `.claude-plugin/marketplace.json` if the new skill expands the plugin's scope
 5. Update `README.md` — add skill to the plugin's table and update the skill count in the catalog table
+6. Update `llms.txt` (skill list and count) and `llms-full.txt` (skill bullet and count); append any new description phrase at the end of the plugin description in all five places it appears
 
 ## When Adding a New Plugin
 

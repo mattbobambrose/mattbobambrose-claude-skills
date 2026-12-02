@@ -37,7 +37,7 @@ Update a single plugin:
 | `code-quality` | Code review, bug finding, cleanup, naming checks, and secrets auditing | 5 | development |
 | `documentation` | Generate and maintain inline docs, API documentation, READMEs, and llms.txt | 5 | documentation |
 | `testing` | Suggest new tests and add tests to raise coverage | 2 | testing |
-| `project-tools` | Suggest features, suggest plugins, draft commits, scaffold skills, audit skill types, validate marketplace, bump versions, generate changelogs, port skills, rename plugins, and check git status | 11 | productivity |
+| `project-tools` | Suggest features, suggest plugins, draft commits, scaffold skills, audit skill types, validate marketplace, bump versions, generate changelogs, port skills, rename plugins, check git status, and capture future ideas | 12 | productivity |
 | `kotlin-tools` | Kotlin/Gradle utilities — generate DTOs from JSON and add Maven dependencies | 2 | development |
 | `hello-world` | Generate a hello world program in any language | 1 command | development |
 | `learning` | Build a personalized course repo on any subject, write lessons on demand, and quiz yourself | 3 | productivity |
@@ -93,7 +93,7 @@ Suggest new tests and add tests to raise coverage.
 
 ### project-tools
 
-Suggest features, suggest plugins, draft commits, scaffold skills, audit skill types, validate marketplace, bump versions, generate changelogs, port skills, rename plugins, and check git status.
+Suggest features, suggest plugins, draft commits, scaffold skills, audit skill types, validate marketplace, bump versions, generate changelogs, port skills, rename plugins, check git status, and capture future ideas.
 
 ```
 /plugin install project-tools@mattbobambrose-claude-skills
@@ -112,6 +112,7 @@ Suggest features, suggest plugins, draft commits, scaffold skills, audit skill t
 | `/port-skill <source-path-or-url> <target-plugin>` | Port a skill from an external source into the marketplace with full wiring |
 | `/rename-plugin <old-name> <new-name>` | Rename a plugin across all marketplace files including directory, catalog, and README |
 | `/git-check` | Report uncommitted changes and unpushed commits in the current repo |
+| `/idea <idea text>` | Capture a future idea mid-conversation into FUTURE_IDEAS.md at the project root without derailing the current task |
 
 ### kotlin-tools
 
